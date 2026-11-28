@@ -52,6 +52,10 @@ import RdCost from '@/views/rd/RdCost.vue'
 import RdHcm from '@/views/rd/RdHcm.vue'
 import RdTax from '@/views/rd/RdTax.vue'
 
+//真理大學模組
+import AuHome from '@/views/au/AuHome.vue'
+import AuAnalysis from '@/views/au/AuAnalysis.vue'
+
 //控制頁
 const controlRoutes = [
   {
@@ -285,6 +289,28 @@ const rd = [
 
 
 
+//真理大學（首頁沿用國際生平台 PartAll；學生主頁、收入分布為真理專用 BI）
+const au = [
+  {
+    path: '/au/all',
+    name: 'AuAll',
+    component: PartAll,
+    meta: { layout: 'au' }
+  },
+  {
+    path: '/au/home',
+    name: 'AuHome',
+    component: AuHome,
+    meta: { layout: 'au' }
+  },
+  {
+    path: '/au/analysis',
+    name: 'AuAnalysis',
+    component: AuAnalysis,
+    meta: { layout: 'au' }
+  }
+]
+
 // 合併所有路由
 const routes = [
   ...controlRoutes,
@@ -294,7 +320,8 @@ const routes = [
   ...storeRoutes,
   ...synet,
   ...sales,
-  ...rd
+  ...rd,
+  ...au
 ]
 
 const router = createRouter({

@@ -12,6 +12,7 @@ import StoreLayout from '@/layouts/StoreLayout.vue'
 import SynetLayout from '@/layouts/SynetLayout.vue'
 import SalesLayout from '@/layouts/SalesLayout.vue'
 import RdLayout from '@/layouts/RdLayout.vue'
+import AuLayout from '@/layouts/AuLayout.vue'
 
 
 export default {
@@ -24,6 +25,7 @@ export default {
       if (type === 'synet') return SynetLayout       
       if (type === 'sales') return SalesLayout       
       if (type === 'rd') return RdLayout       
+      if (type === 'au') return AuLayout
       return DefaultLayout
     }
   }

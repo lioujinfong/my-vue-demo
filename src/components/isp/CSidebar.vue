@@ -41,9 +41,11 @@
 <script>
 export default {
   name: 'CSidebar',
-  data() {
-    return {
-      items: [
+  props: {
+    // 可由外部傳入選單項目；未傳入時使用國際生平台的完整選單
+    items: {
+      type: Array,
+      default: () => [
         {
           titleKey: 'sidebar_isp.partAll',
           path: '/partAll',
@@ -80,7 +82,11 @@ export default {
           icon: 'bi bi-layers',
           color: '#FA5015'
         }
-      ],
+      ]
+    }
+  },
+  data() {
+    return {
       isMobile: false,
       showMenu: false
     }

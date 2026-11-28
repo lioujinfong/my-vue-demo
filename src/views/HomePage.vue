@@ -38,6 +38,11 @@
     <router-link to="/rd/home" class="enter-button">
       {{ $t('navbar_rd.rdTitle') }}
     </router-link>
+
+    <!-- 真理大學 -->
+    <router-link to="/au/all" class="enter-button">
+      {{ $t('navbar_au.auTitle') }}
+    </router-link>
   </div>
 </template>
 

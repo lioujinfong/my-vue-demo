@@ -6,7 +6,7 @@
         <div class="circle">
           <img src="@/assets/mcu_logo.png" alt="Logo" class="circle-img" />
         </div>
-        <a class="navbar-brand">{{ $t('navbar.title') }}</a>
+        <a class="navbar-brand">{{ $t(titleKey) }}</a>
       </div>
 
       <!-- 右側資訊區 -->
@@ -29,6 +29,11 @@
 
 <script setup>
 import { useI18n } from 'vue-i18n'
+
+defineProps({
+  // 標題的語系 key，預設為國際生平台標題
+  titleKey: { type: String, default: 'navbar.title' }
+})
 
 const { locale } = useI18n()
 

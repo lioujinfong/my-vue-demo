@@ -20,6 +20,8 @@ import zhSales from './locales/sales/zh.json'
 import enSales from './locales/sales/en.json'
 import zhRd from './locales/rd/zh.json'
 import enRd from './locales/rd/en.json'
+import zhAu from './locales/au/zh.json'
+import enAu from './locales/au/en.json'
 
 library.add(faHome, faCamera); // 添加需要的圖標
 
@@ -39,7 +41,8 @@ const i18n = createI18n({
       ...zhStore,
       ...zhSynet,
       ...zhSales,
-      ...zhRd
+      ...zhRd,
+      ...zhAu
     },
     en: { 
       ...enISP, 
@@ -47,7 +50,8 @@ const i18n = createI18n({
       ...enStore,
       ...enSynet,
       ...enSales,
-      ...enRd
+      ...enRd,
+      ...enAu
 
     }
   }
