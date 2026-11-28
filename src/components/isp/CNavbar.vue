@@ -4,7 +4,7 @@
       <!-- 左側 logo 和標題 -->
       <div class="left-section">
         <div class="circle">
-          <img src="@/assets/mcu_logo.png" alt="Logo" class="circle-img" />
+          <img :src="logo || defaultLogo" alt="Logo" class="circle-img" />
         </div>
         <a class="navbar-brand">{{ $t(titleKey) }}</a>
       </div>
@@ -29,10 +29,13 @@
 
 <script setup>
 import { useI18n } from 'vue-i18n'
+import defaultLogo from '@/assets/mcu_logo.png'
 
 defineProps({
   // 標題的語系 key，預設為國際生平台標題
-  titleKey: { type: String, default: 'navbar.title' }
+  titleKey: { type: String, default: 'navbar.title' },
+  // 左上角 logo 圖片，未傳入時使用預設校徽
+  logo: { type: String, default: '' }
 })
 
 const { locale } = useI18n()

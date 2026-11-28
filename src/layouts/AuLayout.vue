@@ -1,6 +1,6 @@
 <template>
   <div class="au-layout">
-    <CNavbar title-key="navbar_au.title" />
+    <CNavbar title-key="navbar_au.title" :logo="auLogo" />
 
     <div class="main-body">
       <div class="sidebar">
@@ -20,6 +20,7 @@
 import CNavbar from '@/components/isp/CNavbar.vue'
 import CSidebar from '@/components/isp/CSidebar.vue'
 import CFooter from '@/components/isp/CFooter.vue'
+import auLogo from '@/assets/au_logo.png'
 
 export default {
   name: 'AuLayout',
@@ -30,6 +31,7 @@ export default {
   },
   data() {
     return {
+      auLogo,
       // 真理大學只顯示：首頁、學生主頁、收入分布（顏色參考 au.edu.tw 官網）
       sidebarItems: [
         { titleKey: 'sidebar_isp.partAll', path: '/au/all', icon: 'bi-house-fill', color: '#BF5640' },
