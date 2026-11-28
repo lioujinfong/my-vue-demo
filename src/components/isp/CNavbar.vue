@@ -45,7 +45,7 @@ function switchLang(lang) {
 
 <style scoped>
 .navbar {
-  background: #fa5015 !important;
+  background: var(--theme-primary, #fa5015) !important;
   box-shadow: 0 2px 2px rgba(230, 230, 230, 0.6);
 }
 
@@ -123,7 +123,7 @@ function switchLang(lang) {
 .lang-btn {
   background-color: white;
   border: none;
-  color: #fa5015;
+  color: var(--theme-primary, #fa5015);
   padding: 0.25rem 0.75rem;
   border-radius: 4px;
   font-weight: bold;
@@ -131,7 +131,7 @@ function switchLang(lang) {
 }
 
 .lang-btn:hover {
-  background-color: #ffd6c2;
+  background-color: var(--theme-primary-light, #ffd6c2);
 }
 
 /* 手機版 */

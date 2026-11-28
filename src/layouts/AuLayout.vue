@@ -30,11 +30,11 @@ export default {
   },
   data() {
     return {
-      // 真理大學只顯示：首頁、學生主頁、收入分布
+      // 真理大學只顯示：首頁、學生主頁、收入分布（顏色參考 au.edu.tw 官網）
       sidebarItems: [
-        { titleKey: 'sidebar_isp.partAll', path: '/au/all', icon: 'bi-house-fill', color: '#D10000' },
-        { titleKey: 'sidebar_isp.home', path: '/au/home', icon: 'bi-person-fill', color: '#2894FF' },
-        { titleKey: 'sidebar_isp.analysis', path: '/au/analysis', icon: 'bi-layout-text-window-reverse', color: '#4E9E47' }
+        { titleKey: 'sidebar_isp.partAll', path: '/au/all', icon: 'bi-house-fill', color: '#BF5640' },
+        { titleKey: 'sidebar_isp.home', path: '/au/home', icon: 'bi-person-fill', color: '#A96842' },
+        { titleKey: 'sidebar_isp.analysis', path: '/au/analysis', icon: 'bi-layout-text-window-reverse', color: '#8C3A2B' }
       ]
     }
   }
@@ -43,6 +43,11 @@ export default {
 
 <style scoped>
 .au-layout {
+  /* 真理大學色系（參考 au.edu.tw 官網：主色 #BF5640 磚紅、輔色 #A96842 棕） */
+  --theme-primary: #BF5640;
+  --theme-primary-light: #F4DDD7;
+  --theme-accent: #A96842;
+  --theme-footer: #BF5640;
   display: flex;
   flex-direction: column;
   min-height: 100vh;

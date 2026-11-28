@@ -74,7 +74,7 @@ export default {
   display: flex;
   flex-direction: column;
   width: 100%;
-  background-color: #ff6f00; /* 橙色背景 */
+  background-color: var(--theme-footer, #ff6f00); /* 預設橙色，可由 layout 覆寫 */
   border-radius: 1.25rem; /* 20px */
   padding: 1.25rem; /* 20px */
   box-sizing: border-box;

@@ -155,7 +155,7 @@ export default {
 
 .router-link-active .card:not(.router-link-exact-active),
 .router-link-exact-active .card:not(.router-link-active) {
-  background-color: #faaa15;
+  background-color: var(--theme-accent, #faaa15);
   color: white;
 }
 
@@ -231,7 +231,7 @@ a {
 }
 
 .menu-toggle {
-  background-color: #fa5015;
+  background-color: var(--theme-primary, #fa5015);
   color: white;
   border: none;
   padding: 0.5rem 1rem;
