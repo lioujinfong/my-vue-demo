@@ -2,5 +2,16 @@
   "navbar_au": {
     "auTitle": "Aletheia University",
     "title": "Aletheia University Institutional Research"
+  },
+  "footer_au": {
+    "locationInfoTitle": "Campus Information",
+    "taipei": "Taipei Campus",
+    "taipeiAddress": "No. 32, Zhenli St., Tamsui Dist., New Taipei City 25103",
+    "tainan": "Tainan Campus",
+    "tainanAddress": "No. 70-11, Beishiliao, Madou Dist., Tainan City 72147",
+    "googleMap": "Google Maps",
+    "website": "Aletheia University Website",
+    "phone": "Phone",
+    "copyright": "All Rights Reserved"
   }
 }

@@ -2,5 +2,16 @@
   "navbar_au": {
     "auTitle": "真理大學",
     "title": "真理大學 校務研究"
+  },
+  "footer_au": {
+    "locationInfoTitle": "校區資訊",
+    "taipei": "台北校區",
+    "taipeiAddress": "25103 新北市淡水區真理街32號",
+    "tainan": "台南校區",
+    "tainanAddress": "72147 台南市麻豆區北勢寮70-11號",
+    "googleMap": "Google地圖",
+    "website": "真理大學官網",
+    "phone": "聯絡電話",
+    "copyright": "真理大學 版權所有"
   }
 }

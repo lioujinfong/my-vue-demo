@@ -1,7 +1,7 @@
 <template>
   <div class="iframe-container">
     <iframe title="真理用-外籍生-收入概況"
-      src="https://app.powerbi.com/view?r=eyJrIjoiNzhjYzdiMGMtM2Q4Ny00YzJlLTk4YzEtMWQyM2IzOTE4NTQwIiwidCI6IjFlZjg1NDQ4LTIwYzItNDQwYS04NzFkLTRmM2RlZjExMDQyZiIsImMiOjEwfQ%3D%3D"
+      src="https://app.powerbi.com/view?r=eyJrIjoiMGYzYzdmZmQtYjhlNS00OWVjLTk0ZWUtMDc5MWNjNWY4YzQ4IiwidCI6IjFlZjg1NDQ4LTIwYzItNDQwYS04NzFkLTRmM2RlZjExMDQyZiIsImMiOjEwfQ%3D%3D"
       frameborder="0" allowFullScreen="true"></iframe>
   </div>
 </template>

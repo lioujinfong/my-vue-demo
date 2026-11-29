@@ -10,9 +10,8 @@
         <slot />
       </div>
     </div>
-    <!-- 頁尾暫時隱藏（僅真理大學）；要恢復時把 showFooter 改成 true -->
-    <footer v-if="showFooter">
-      <CFooter />
+    <footer>
+      <AuFooter />
     </footer>
   </div>
 </template>
@@ -20,7 +19,7 @@
 <script>
 import CNavbar from '@/components/isp/CNavbar.vue'
 import CSidebar from '@/components/isp/CSidebar.vue'
-import CFooter from '@/components/isp/CFooter.vue'
+import AuFooter from '@/components/au/AuFooter.vue'
 import auLogo from '@/assets/au_logo.png'
 
 export default {
@@ -28,12 +27,11 @@ export default {
   components: {
     CNavbar,
     CSidebar,
-    CFooter
+    AuFooter
   },
   data() {
     return {
       auLogo,
-      showFooter: false,
       // 真理大學只顯示：首頁、學生主頁、收入分布（顏色參考 au.edu.tw 官網）
       sidebarItems: [
         { titleKey: 'sidebar_isp.partAll', path: '/au/all', icon: 'bi-house-fill', color: '#BF5640' },
